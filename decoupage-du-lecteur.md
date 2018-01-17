@@ -4,7 +4,7 @@
 - le lecteur cherche des rectangles blancs sur fond noir (si trop ou pas assez éventuelle rétro-action sur les paramètres de prétraitement pour les images suivantes).
 - Pour chaque rectangle blanc sur fond noir, le lecteur cherche à extraire le motif associé (à nouveau, possible rétroaction sur les paramètres pour améliorer l'acquisition)
 - Chaque motif est redressé pour compenser la perspective (nécessité de trouver les sommets du carré dans lequel est inscrit le motif)
-- L'image redressée est découpée en 25 petits carreaux dont seuls 12 sont significatifs puisque le motif de base est \:
+- L'image redressée est découpée en 25 petits carreaux dont seuls 12 sont significatifs puisque le motif de base est (0 pour blanc, 1 pour noir)\:
 
 |1|0|0|0|1|
 
