@@ -1,2 +1,2 @@
-- [la prise en charge des marqueurs aruco](https://docs.opencv.org/3.4.0/d5/dae/tutorial_aruco_detection.html) par open cv
+- [la prise en charge des marqueurs aruco](https://docs.opencv.org/3.4.0/d5/dae/tutorial_aruco_detection.html) par open cv, notamment pour le redressage des signaux pour annuler la perspective et le décodage des signaux.
 - [le projet de paperclickers en java](https://github.com/learningtitans/paperclickers)
